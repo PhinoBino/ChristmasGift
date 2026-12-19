@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Christmas Surprise</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/messages.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-decoration">
+        <span class="star star-one">✦</span>
+        <span class="star star-two">✧</span>
+        <span class="star star-three">✦</span>
+        <span class="star star-four">✧</span>
+    </div>
+
+    <main class="main-container">
+
+        <!-- Header -->
+        <header class="site-header">
+            <p class="eyebrow">DECEMBER 2026</p>
+
+            <h1>A Little Something for You</h1>
+
+            <p class="subtitle">
+                Twelve little days, a few reminders, and one special letter.
+            </p>
+        </header>
+
+        <!-- PASSWORD SCREEN -->
+        <section id="password-screen" class="screen password-screen">
+
+            <div class="gift-icon">🎁</div>
+
+            <p class="eyebrow">A LITTLE SURPRISE</p>
+
+            <h2>Hey, Touty ♡</h2>
+
+            <p class="description">
+                I had a few things I wanted to tell you, and December seemed like a lovely excuse.
+            </p>
+
+            <p class="opening-date">
+                YOUR LITTLE GIFT STARTS ON DECEMBER 20
+            </p>
+
+            <form id="password-form">
+
+                <input type="password" id="password-input" placeholder="Enter your password..." autocomplete="off" required>
+
+                <button type="submit" class="main-button">
+                    Unlock your gift ♡
+                </button>
+
+                <p id="password-error" class="error-message"></p>
+
+            </form>
+
+        </section>
+
+        <!-- CALENDAR SCREEN -->
+        <section id="daily-screen" class="screen hidden">
+
+            <p class="eyebrow">A LITTLE SOMETHING, EVERY DAY</p>
+
+            <h2>One little note for every day.<br> Open them as they come ♡</h2>
+
+
+            <!-- COUNTDOWN -->
+            <div class="countdown-box">
+
+                <p class="countdown-heading">
+                    UNTIL THE SURPRISE
+                </p>
+
+                <div id="countdown">
+
+                    <div class="countdown-unit">
+                        <span id="countdown-days">00</span>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-hours">00</span>
+                        <small>HOURS</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-minutes">00</span>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div class="countdown-separator">:</div>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-seconds">00</span>
+                        <small>SECONDS</small>
+                    </div>
+
+                </div>
+
+                <p class="countdown-note">
+                    Something special is waiting for you on December 31. ♡
+                </p>
+
+            </div>
+
+            <!-- ADVENT CALENDAR -->
+            <div id="days-container" class="days-container">
+                <!-- JavaScript creates the day cards here -->
+            </div>
+
+            <p class="calendar-footer">
+                Take your time. There's no rush. ♡
+            </p>
+
+        </section>
+
+        <!-- DAILY NOTE SCREEN -->
+        <section id="note-screen" class="screen hidden">
+
+            <button id="note-back-button" class="back-button">
+                ← Back to the calendar
+            </button>
+
+            <article class="note-paper">
+
+                <div class="paper-top-decoration">✧</div>
+
+                <p id="note-date" class="note-date">
+                    DECEMBER 20, 2026
+                </p>
+
+                <h2 id="note-title">A little reminder</h2>
+
+                <div class="note-ornament">♡</div>
+
+                <blockquote id="note-verse" class="note-verse">
+                </blockquote>
+
+                <p id="note-reference" class="note-reference">
+                </p>
+
+                <div class="note-divider">
+                    ✧ &nbsp; ✧ &nbsp; ✧
+                </div>
+
+                <p id="note-text" class="note-text">
+                </p>
+
+                <p class="note-signature">
+                    Your lucky charm ♡
+                </p>
+
+            </article>
+
+            <button id="note-back-bottom" class="back-button bottom-back">
+                ← Back to the calendar
+            </button>
+
+        </section>
+
+        <!-- FINAL LETTER SCREEN -->
+        <section id="final-letter-screen" class="screen hidden">
+
+            <button id="letter-back-button" class="back-button">
+                ← Back to the calendar
+            </button>
+
+            <article class="final-letter-paper">
+
+                <p class="eyebrow letter-eyebrow">
+                    DECEMBER 31, 2026
+                </p>
+
+                <div class="letter-top-decoration">✧</div>
+
+                <h2>One of My Favorite Unexpected Things</h2>
+
+                <div class="letter-small-divider">♡</div>
+
+                <p class="letter-greeting">
+                    To my favourite unexpected chapter,
+                </p>
+
+                <div class="final-letter-text">
+
+                    <p>
+                        If someone had told me a little while ago that I'd be spending part of my December making a whole website for someone I had only just met, I would've probably laughed and asked them what they were talking about.
+                    </p>
+
+                    <p>
+                        And yet, here I am.
+                    </p>
+
+                    <p>
+                        I don't think you realise how easily you've found your way into my days. Somewhere between our conversations, your silly jokes, your honesty, and all the little things you say without even thinking twice, you became someone I genuinely look forward to
+                        hearing from.
+                    </p>
+
+                    <p>
+                        I like that I can be completely myself with you. I can talk too much, make terrible jokes, get distracted halfway through a story, or tell you something that has absolutely nothing to do with the conversation, and somehow, it all feels natural.
+                    </p>
+
+                    <p>
+                        I like your sweetness, even when you pretend you're not being sweet. I like how you make me laugh, how you tell me things exactly as they are, and how even the simplest conversations with you can become the highlight of an otherwise ordinary day.
+                    </p>
+
+                    <p>
+                        And I hope you know that I don't take these little things for granted.
+                    </p>
+
+                    <p>
+                        I know we haven't known each other for very long, and there's still so much we haven't learned about one another. We have stories we haven't told, places we haven't been, and probably a ridiculous number of conversations ahead of us.
+                    </p>
+
+                    <p>
+                        I don't want to rush any of that. I actually like the idea of getting to know you slowly, discovering more little things about you, and finding new reasons to smile along the way.
+                    </p>
+
+                    <p>
+                        I just want you to know that I'm really glad I got to meet you.
+                    </p>
+
+                    <p>
+                        Thank you for being sweet to me, for making me laugh, for being someone I can look forward to talking to, and for making these last days of the year feel a little more special.
+                    </p>
+
+                    <p>
+                        I pray that God takes care of you, blesses your days, protects the people you love, and gives you so many reasons to smile in the coming year.
+                    </p>
+
+                    <p>
+                        And if He allows our paths to keep crossing, I hope we make some really lovely memories along the way.
+                    </p>
+
+                    <p>
+                        One last thing, because apparently I can't finish anything without being a little annoying:
+                    </p>
+
+                    <p>
+                        You may have started this whole thing as a random person I happened to meet, but you've become one of my favourite people to talk to.
+                    </p>
+
+                    <p>
+                        And I think that's pretty special.
+                    </p>
+
+                    <p>
+                        Merry Christmas and a very happy New Year, Tony.
+                    </p>
+
+                    <p>
+                        I'm sending you the biggest hug, an unreasonable amount of affection, and a little reminder that your lucky charm is very, very fond of you.
+                    </p>
+
+                </div>
+
+                <div class="letter-ending-decoration">♡</div>
+
+                <p class="letter-signature">
+                    With love,<br> Your Lucky Charm ♡
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            Made with love, by your lucky charm ♡
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
