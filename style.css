@@ -21,6 +21,11 @@
     display: none !important;
 }
 
+
+.hidden {
+    display: none !important;
+}
+
 body {
     min-height: 100vh;
     background: radial-gradient(circle at 15% 15%, #31503c 0%, transparent 35%), radial-gradient(circle at 85% 85%, #3a2b24 0%, transparent 30%), var(--dark-green);
